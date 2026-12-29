@@ -1,10 +1,10 @@
 # Rackvora support
 
-**Rackvora: Tile Rack Review** is an offline walnut tile-rack review tool for post-game English tabletop word-play comparison: keep existing board letters anchored in brass, slide through candidate plays, verify zero-point blank placements and cross-words, and see exactly which tiles remain on your rack—with zero ads and zero accounts.
+**Rackvora: Tile Rack Review** is an offline high-contrast Swiss paper-ink tile-rack review tool for post-game English tabletop word-play comparison: keep existing board letters anchored in electric cobalt, slide through candidate plays, verify zero-point blank placements and cross-words, and see exactly which tiles remain on your rack—with zero ads and zero accounts.
 
 ## Getting started
 
-1. Launch Rackvora directly onto the Dinner Table sample hand. Slide or tap the notched walnut bottom rail—anchored board letters stay locked in brass while rack tiles swap cleanly into place, showing point differences and exact remaining rack tiles in their original slots.
+1. Launch Rackvora directly onto the Dinner Table sample hand. Slide or tap the notched bottom rail—anchored board letters stay locked in cobalt while rack tiles swap cleanly into place, showing point differences and exact remaining rack tiles in their original slots.
 2. Tap `+ Use Mine` (`Hands`) to enter any disputed single line, hand rack (including zero-point blank tiles) and perpendicular cross-letters against the built-in offline English word list, test all 3 sample hands (**Dinner Table**, **Twin E**, **Corner Hook**), or manage up to **3 active personal hands** with unlimited free archiving and local JSON backups.
 3. Free access includes all 3 sample hands, full offline English single-line & cross-word validation, blank-tile swap checks, 3 active personal hands with free archiving, and **unlimited watermark-free single-page comparison `PDF` exports**.
 
